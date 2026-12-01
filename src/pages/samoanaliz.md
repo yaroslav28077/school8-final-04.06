@@ -46,8 +46,15 @@ blocks:
       - year: 2026-2027
         documents:
           - date: 2026-2027
-            name: Самооцінювання за напрямами "Освітнє середовище", "Система оцінювання",
-              "Педагогічна діяльність педагогічних працівників", "Управлінські
-              процеси"
-            url: https://drive.google.com/drive/folders/1dUBwenjz788qTP1ZIH-9B4cv4eYaSACZ?usp=sharing
+            name: '"Освітнє середовище"'
+            url: https://drive.google.com/drive/folders/1-3cfIL5RPifyORDjqNLNjHXVMu3O7BMc?usp=sharing
+          - name: '"Система оцінювання"'
+            date: 2026-2027
+            url: https://drive.google.com/drive/folders/1-WkBvY-7OuSNiF9amfjCLnCmZSX6-BPZ?usp=sharing
+          - name: '"Педагогічна діяльність педагогічних працівників"'
+            date: 2026-2027
+            url: https://drive.google.com/drive/folders/1EGbElYYxjomqzKw2vPLz7AmpDdhSIPfq?usp=sharing
+          - name: '"Управлінські процеси"'
+            date: 2026-2027
+            url: https://drive.google.com/drive/folders/11YOWnXr6jdkglbAbtiixwMloLeNFVMfx?usp=sharing
 ---
