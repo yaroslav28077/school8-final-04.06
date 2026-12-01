@@ -45,6 +45,8 @@ blocks:
           - url: https://docs.google.com/document/d/1Nfrb20EAkLxVOKuBTJKeUwtDrNJPlbbv/edit?usp=sharing&ouid=114220116981272591090&rtpof=true&sd=true
             date: (2026-2027 н.р.)
             name: Кібербулінг кіберполіція
+          - name: ЯК ЗАБЕЗПЕЧИТИ СЕБЕ В МЕРЕЖІ ІНТЕРНЕТ
+            url: https://drive.google.com/file/d/1gy2Xuaj1ZtNw47MtqIif36Q4MJ0yy94w/view?usp=sharing
   - type: docs_block
     docs_style: simple
     title: Загальна інформація та законодавство
