@@ -116,7 +116,7 @@ blocks:
           Сімперович
           Катерина Іванівна
         subject: Асистент учителя
-        photo: ""
+        photo: /assets/img/uploads/зображення_viber_2026-12-02_10-50-40-285.jpg
         category: Спеціаліст
         title_badge: ""
         experience: 1 рік
