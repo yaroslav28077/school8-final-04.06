@@ -55,6 +55,6 @@ blocks:
             date: 2026-2027
             url: https://drive.google.com/drive/folders/1EGbElYYxjomqzKw2vPLz7AmpDdhSIPfq?usp=sharing
           - name: '"Управлінські процеси"'
-            date: 2026-2027
+            date: 2026-2027.
             url: https://drive.google.com/drive/folders/11YOWnXr6jdkglbAbtiixwMloLeNFVMfx?usp=sharing
 ---
