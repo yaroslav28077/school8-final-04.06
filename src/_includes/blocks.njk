@@ -1266,6 +1266,103 @@
           </div>
         </div>
       </section>
+
+    {# 32. Блок статистики кадрів #}
+    {% elif block.type == "staff_stats_block" %}
+      <section class="section">
+        <div class="container">
+          {% if block.title %}<h1 class="page-title">{{ block.title }}</h1>{% endif %}
+          <div class="staff-summary">
+            <div class="main-stat">
+              <span class="stat-number">{{ block.total_count }}</span>
+              <span class="stat-label">{{ block.total_label }}</span>
+            </div>
+            {% if block.subtitle %}
+              <h3 class="staff-subtitle">{{ block.subtitle }}</h3>
+            {% endif %}
+            {% if block.stats %}
+              <ul class="stats-list">
+                {% for item in block.stats %}
+                  <li>
+                    <span><span class="check-icon">✔</span> {{ item.label }}</span>
+                    <span class="count-badge{% if item.badge_color == 'green' %} green{% elif item.badge_color == 'gray' %} gray{% endif %}">{{ item.count }}</span>
+                  </li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          </div>
+          {% if block.doc_text and block.doc_url %}
+            <div style="margin-top: 30px; text-align: center;">
+              <a href="{{ block.doc_url }}" target="_blank" rel="noopener" class="doc-link" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; max-width: 400px; margin: 0 auto;">
+                {% if block.doc_icon %}<span class="doc-icon">{{ block.doc_icon }}</span> {% endif %}{{ block.doc_text }}
+              </a>
+            </div>
+          {% endif %}
+        </div>
+      </section>
+
+    {# 33. Блок «Освітній Хакатон» #}
+    {% elif block.type == "hackathon_block" %}
+      {% if block.hero_title or block.hero_subtitle %}
+        <section class="hackathon-hero">
+          <div class="container">
+            {% if block.hero_title %}<h1>{{ block.hero_title }}</h1>{% endif %}
+            {% if block.hero_subtitle %}<p class="subtitle">{{ block.hero_subtitle }}</p>{% endif %}
+          </div>
+        </section>
+      {% endif %}
+      <section class="section">
+        <div class="container">
+          {% if block.intro_title or block.intro_content %}
+            <div class="hackathon-intro">
+              {% if block.intro_title %}<h2>{{ block.intro_title }}</h2>{% endif %}
+              {% if block.intro_content %}{{ block.intro_content | markdown | safe }}{% endif %}
+            </div>
+          {% endif %}
+
+          {% if block.days %}
+            <div class="day-cards-grid">
+              {% for day in block.days %}
+                <div class="day-card">
+                  <div class="day-card-header">
+                    <div class="day-name">{{ day.day_name }}</div>
+                    {% if day.day_date %}<div class="day-date">{{ day.day_date }}</div>{% endif %}
+                  </div>
+                  <div class="day-card-body">
+                    {% if day.title %}<h4>{{ day.title }}</h4>{% endif %}
+                    {% if day.desc %}<p>{{ day.desc }}</p>{% endif %}
+                    {% if day.activities %}
+                      <ul>
+                        {% for act in day.activities %}
+                          <li>{{ act }}</li>
+                        {% endfor %}
+                      </ul>
+                    {% endif %}
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+
+          {% if block.details %}
+            <div class="info-section">
+              {% if block.details_title %}<h3>{{ block.details_title }}</h3>{% endif %}
+              {% for item in block.details %}
+                <div class="highlight-box">
+                  {{ item.content | markdown | safe }}
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+
+          {% if block.cta_title or block.cta_content %}
+            <div class="info-block info-block-green" style="margin-top: 40px;">
+              {% if block.cta_title %}<h3 style="margin-bottom: 20px;">{{ block.cta_title }}</h3>{% endif %}
+              {% if block.cta_content %}{{ block.cta_content | markdown | safe }}{% endif %}
+            </div>
+          {% endif %}
+        </div>
+      </section>
     {% endif %}
   {% endfor %}
 {% endmacro %}

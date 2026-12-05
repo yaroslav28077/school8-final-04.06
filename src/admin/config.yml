@@ -642,3 +642,52 @@ collections:
               - { label: "Список випадків для звернення (булети)", name: "contact_box_bullets", widget: "list", field: { label: "Пункт", name: "bullet", widget: "string" }, required: false }
               - { label: "Текст кнопки дії (напр: Блог)", name: "btn_text", widget: "string", required: false }
               - { label: "Посилання кнопки дії", name: "btn_url", widget: "string", required: false }
+
+          # 32. Блок статистики кадрів
+          - label: "Блок статистики кадрів"
+            name: "staff_stats_block"
+            widget: "object"
+            fields:
+              - { label: "Заголовок сторінки", name: "title", widget: "string", default: "Кадровий склад", required: false }
+              - { label: "Загальна кількість працівників (велике число)", name: "total_count", widget: "string", default: "32" }
+              - { label: "Підпис під загальною кількістю", name: "total_label", widget: "string", default: "Всього педагогічних працівників у закладі" }
+              - { label: "Підзаголовок перед списком", name: "subtitle", widget: "string", default: "Якісний склад педагогічного колективу:", required: false }
+              - label: "Показники колективу"
+                name: "stats"
+                widget: "list"
+                fields:
+                  - { label: "Назва показника", name: "label", widget: "string" }
+                  - { label: "Кількість", name: "count", widget: "string" }
+                  - { label: "Колір бейджа", name: "badge_color", widget: "select", options: ["orange", "green", "gray"], default: "orange", required: false }
+              - { label: "Текст кнопки документа (внизу)", name: "doc_text", widget: "string", required: false }
+              - { label: "Посилання на документ (Google Drive/файл)", name: "doc_url", widget: "string", required: false }
+              - { label: "Емодзі-іконка документа", name: "doc_icon", widget: "string", default: "📂", required: false }
+
+          # 33. Блок «Освітній Хакатон»
+          - label: "Блок «Освітній Хакатон»"
+            name: "hackathon_block"
+            widget: "object"
+            fields:
+              - { label: "Заголовок банера", name: "hero_title", widget: "string", required: false }
+              - { label: "Підзаголовок банера", name: "hero_subtitle", widget: "text", required: false }
+              - { label: "Заголовок вступної картки", name: "intro_title", widget: "string", required: false }
+              - { label: "Текст вступної картки", name: "intro_content", widget: "markdown", required: false }
+              - label: "Картки тематичних днів"
+                name: "days"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Назва дня (напр: 📊 Цифровий Понеділок)", name: "day_name", widget: "string" }
+                  - { label: "Дата (напр: 08.12)", name: "day_date", widget: "string", required: false }
+                  - { label: "Заголовок картки", name: "title", widget: "string", required: false }
+                  - { label: "Опис", name: "desc", widget: "text", required: false }
+                  - { label: "Список активностей", name: "activities", widget: "list", field: { label: "Активність", name: "activity", widget: "string" }, required: false }
+              - { label: "Заголовок секції деталей", name: "details_title", widget: "string", default: "Деталі кожного дня", required: false }
+              - label: "Детальні картки по днях"
+                name: "details"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Текст картки", name: "content", widget: "markdown" }
+              - { label: "Заголовок зеленого блоку запрошення", name: "cta_title", widget: "string", required: false }
+              - { label: "Текст зеленого блоку запрошення", name: "cta_content", widget: "markdown", required: false }
