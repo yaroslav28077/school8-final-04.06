@@ -1,35 +1,39 @@
 ---
-title: "Кадровий склад"
-layout: "layout.njk"
-permalink: "/staff/"
-description: "Кадровий склад та якісні показники педагогічного колективу Української класичної гімназії Лубенської міської ради."
+title: Кадровий склад
+permalink: /staff/
+description: Кадровий склад та якісні показники педагогічного колективу
+  Української класичної гімназії Лубенської міської ради.
+layout: layout.njk
 editable: true
 blocks:
-  - type: "staff_stats_block"
-    title: "Кадровий склад"
-    total_count: "32"
-    total_label: "Всього педагогічних працівників у закладі"
+  - doc_icon: 📂
+    doc_url: https://drive.google.com/file/d/1g8JBkY0n4AjV12g7Wdo-JITnfHg0ALrb/view?usp=sharing
+    total_count: "37"
+    doc_text: Кадрове забезпечення
     subtitle: "Якісний склад педагогічного колективу:"
+    title: Кадровий склад
+    total_label: Всього педагогічних працівників у закладі
+    type: staff_stats_block
     stats:
-      - label: "Мають вищу освіту"
-        count: "32"
-        badge_color: "green"
-      - label: "Учителів вищої кваліфікаційної категорії"
-        count: "21"
-        badge_color: "orange"
-      - label: "Учителів першої кваліфікаційної категорії"
+      - label: Мають вищу освіту
+        count: "37"
+        badge_color: green
+      - label: Учителів вищої кваліфікаційної категорії
+        count: "22"
+        badge_color: orange
+      - label: Учителів першої кваліфікаційної категорії
+        count: "5"
+        badge_color: orange
+      - label: Учителів другої кваліфікаційної категорії
+        count: "3"
+        badge_color: orange
+      - badge_color: orange
+        label: Спеціаліст
         count: "7"
-        badge_color: "orange"
-      - label: "Учителів другої кваліфікаційної категорії"
-        count: "2"
-        badge_color: "orange"
-      - label: "Мають звання «Учитель-методист»"
-        count: "7"
-        badge_color: "orange"
-      - label: "Мають звання «Старший учитель»"
-        count: "10"
-        badge_color: "orange"
-    doc_icon: "📂"
-    doc_text: "Кадрове забезпечення"
-    doc_url: "https://drive.google.com/file/d/1eGs-od54dwYZ6lo-CxE0ZEgtHjOt50JL/view?usp=sharing"
+      - label: Мають звання «Учитель-методист»
+        count: "11"
+        badge_color: orange
+      - label: Мають звання «Старший учитель»
+        count: "8"
+        badge_color: orange
 ---
